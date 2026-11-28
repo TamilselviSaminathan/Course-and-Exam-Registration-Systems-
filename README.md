@@ -1,8 +1,8 @@
 # Course-Reservation-and-Exam-registration-systems
 
-# Reg No:
-# Name:
-# Date:
+# Reg No:212225040461
+# Name:TAMILSELVI S
+# Date:28/11/26
 
 
 # AIM:
@@ -41,6 +41,7 @@ Specifying the context and requirements of a system
 
 
 
+<img width="1902" height="1002" alt="Screenshot 2026-10-21 165214" src="https://github.com/user-attachments/assets/e203da18-0be1-44c9-97ba-d2209ce7bfbe" />
 
 
 
@@ -59,7 +60,7 @@ Visually express any specific needs of a system and disseminate that information
 
 Create detailed charts that…
 
-
+<img width="1237" height="960" alt="image" src="https://github.com/user-attachments/assets/42a4fd59-bc0e-4d6a-97b1-2566897cd290" />
 
 # COMMUNICTION DIAGRAM:
 
@@ -67,7 +68,7 @@ A communication diagram offers the same information as a sequence diagram, but w
 
 Communication diagrams offer benefits similar to sequence diagrams, but they will offer a better understanding of how components communicate and interact with each other rather than solely emphasizing the sequence of events. They can be a useful reference for businesses, organizations, and engineers who need to visualize and understand the physical communications within a program. Try drawing a sequence diagram to:
 
-
+<img width="1235" height="957" alt="image" src="https://github.com/user-attachments/assets/c4213180-e004-4d4d-a6d1-2b550ef5b28a" />
 
 
 # PACKAGE DIAGRAM:
@@ -81,7 +82,7 @@ A well-designed package diagram provides numerous benefits to those looking to c
 
 
 
-
+<img width="1243" height="967" alt="image" src="https://github.com/user-attachments/assets/39b78bd6-69d8-431b-980f-0abfa3b8823f" />
 
 
 
@@ -98,7 +99,7 @@ Demonstrate the logic of an algorithm.
 Describe the steps performed in a UML use case.
 
 
-
+<img width="1236" height="956" alt="image" src="https://github.com/user-attachments/assets/9d5644bf-28cc-4a92-a168-091f76054098" />
 
 
 # SEQUENCE DIAGRAM
@@ -120,7 +121,7 @@ Plan and understand the detailed functionality of an existing or future scenario
 
 
 
-
+<img width="1244" height="963" alt="image" src="https://github.com/user-attachments/assets/f520218c-23cc-43ad-b658-b316271bf2f9" />
 
 
 # RESULT
